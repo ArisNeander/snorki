@@ -25,6 +25,8 @@ https://absolut-rock.live-sm.absolutradio.de/absolut-rock/stream/aacp
 https://absolutradio.de/api/m3u/absolut-clubnight.m3u
 #EXTINF:-1 tvg-name="Absolut Coffeemusic" group-title="International" radio="true" tvg-logo="https://raw.githubusercontent.com/ArisNeander/snorki/master/logos/logo-absolut-radio-coffeemusic.png",Absolut Coffeemusic
 https://www.absolutradio.de/api/m3u/coffeemusic.m3u
+#EXTINF:-1 tvg-name="Absolut Christmas Time" group-title="International" radio="true" tvg-logo="https://cms.antenne-deutschland.de/api/media/file/christmas_time-1.webp",Absolut Christmas Time
+https://absolut-christmastime.live-sm.absolutradio.de/absolut-christmastime/stream/aacp
 #EXTINF:-1 tvg-name="Groove Salad" group-title="International" radio="true" tvg-logo="https://raw.githubusercontent.com/ArisNeander/snorki/master/logos/groovesalad.png",Groove Salad
 https://somafm.com/groovesalad256.pls
 #EXTINF:-1 tvg-name="Triple R" group-title="International" radio="true" tvg-logo="https://www.rrr.org.au/assets/main/assets/public/favicon/favicon-192.a118bf57.png",Triple R
